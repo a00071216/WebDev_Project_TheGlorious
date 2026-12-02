@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="CSS/style.css">
+        
+
+        
+
+        <title> Contact</title>
+    </head>
+
+
+    <body>
+
+        <nav class="navbar">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <div id="form_content" class="form_content">
+            <section>
+            <h1>User registration</h1>
+                <form id="registrationForm">
+                    <label for="fname">Full name:</label><br>
+                    <input type="text" id="fname" name="fname"><br>
+
+                    <label for="email">Email:</label><br>
+                    <input type="email" id="email" name="email"><br><br>
+
+                    <label for="services">Choose a service:</label>
+                    <select id="services" name="services">
+                        <option value="" disabled selected>Select a service...</option>
+                        <option value="bohobraids">boho braids</option>
+                        <option value="frenchcurls">french curls</option>
+                        <option value="boxbraids">Box braids</option>
+                        <option value="fulanibraids">Fulani braids</option>
+                        <option value="peekaboobraids">Peekaboo braids</option>
+                        <option value="microbraids">Micro braids</option>
+                         <option value="no_style">No style</option>
+                    </select><br><br>
+
+                     <label for="addons">Choose an addon:</label>
+                    <select id="addons" name="addons">
+                        <option value="" disabled selected>Select an addon...</option>
+                        <option value="wash_dry">Wash and blowdry</option>
+                        <option value="dry">Blowdry</option>
+                        <option value="no_add">No addon</option>
+                    </select><br><br>
+
+                    <label for="dets">Additional details:</label><br>
+                    <input type="text" id="dets" name="dets"><br>
+
+
+                    <input type="submit" value="Submit">
+                </form>
+            </section>
+        </div>
+
+        
+        
+        <script src="style.js"></script>
+
+    </body>
+
+
+</html>

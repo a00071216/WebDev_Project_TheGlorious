@@ -6,20 +6,32 @@ body {
    background-repeat: no-repeat;
    background-size: cover;
    color: white;
+   font-family: Arial, sans-serif;
 }
 
 h1 {
    text-align: center;
    text-size-adjust: 50px;
+   font-family: Arial, sans-serif;
 }
 
 .quote{
-   text-align: center;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color:rgb(33, 100, 36);
+    
+    
+}
+
+.heading{
+    text-align: center;
+    font-family: Arial, sans-serif;
+    color:rgb(33, 100, 36);
 }
 
 
 h2{
-   text-align: center;
+   text-align: center; font-family: Arial, sans-serif;
 }
 /*background image for about*/
 .about-banner {
@@ -29,17 +41,15 @@ h2{
     background-repeat: no-repeat;
     padding: 40px;
     border: 2px solid white;
+    font-family: Arial, sans-serif;
 }
 
 .brandname {
-    color:rgb(33, 100, 36)
-    
+    color:rgb(33, 100, 36);
+    font-family: Arial, sans-serif;
 }
 
-.quote {
-    color:rgb(33, 100, 36)
-    
-}
+
 
 
 .hairlist{
@@ -57,8 +67,65 @@ h2{
    padding: 15px;
    text-align: center;
    border-bottom: 2px solid white;     /* Matches your about-banner border style */
-   margin-bottom: 15%;   
+   margin-bottom: 15%;
+   font-family: Arial, sans-serif;   
 }
+
+.form_content {
+    display: flex;
+    background-color: #000000;
+    color: #ffffff;
+    max-width: 450px;
+    margin: 50px auto; /* Centers horizontally and adds top/bottom space */
+    padding: 30px;
+    border-radius: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.form_content h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Make labels bold and white */
+.form_content label {
+    color: #ffffff;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 5px;
+}
+
+/* Style input boxes and dropdowns with a green border */
+.form_content input[type="text"],
+.form_content input[type="email"],
+.form_content select {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid #276b37; /* Green border */
+    border-radius: 5px;
+    box-sizing: border-box; /* Keeps padding inside the 100% width */
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* Style the submit button to match */
+.form_content input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    background-color: #28a745;
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.form_content input[type="submit"]:hover {
+    background-color: #218838;
+}
+
+
 /*Making image a circle*/
 img {
     display: block;
@@ -76,7 +143,8 @@ img {
     padding: 15px;
     text-align: center;
     border-bottom: 2px solid white;     /* Matches your about-banner border style */
-    margin-bottom: 30px;                /* Pushes content down so it's not cramped */
+    margin-bottom: 30px;     
+    font-family: Arial, sans-serif;           /* Pushes content down so it's not cramped */
 }
 
 .navbar a {
@@ -88,26 +156,12 @@ img {
     padding: 8px 15px;
     border-radius: 5px;
     transition: background-color 0.3s ease; /* Smooth transition for the hover effect */
+    font-family: Arial, sans-serif;
 }
 
 .navbar a:hover {
     background-color: rgba(255, 255, 255, 0.2); /* Highlights the link when hovered */
-}
-
-.contact {
-    color: black;
-    padding: 15px 32px;
-    border: none;
-    border-radius: 4px;
-    font-size: 16px;
-    
-}
-
-.contact:hover {
-    background-color: rgb(211, 142, 40);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
-    cursor: pointer;
-    
+    font-family: Arial, sans-serif;
 }
 
 .footer {
@@ -115,6 +169,7 @@ img {
     color: #fff;
     padding: 20px;
     text-align: center;
+   
     
     
 }
@@ -176,3 +231,4 @@ img {
         height: 180px;
     }
 }
+
